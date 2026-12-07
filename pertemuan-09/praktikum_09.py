@@ -186,6 +186,14 @@ if __name__ == "__main__":
     print("Jumlah Node:", tree.count_nodes(tree.root))
     print("Jumlah Leaf:", tree.count_leaves(tree.root))
 
+    print("""
+        [A]
+       /   \\
+     [B]   [C]
+     / \\     \\
+   [D] [E]   [F]
+""")
+
     # ==========================================
     # TUGAS 2: DFS TRAVERSAL
     # ==========================================
