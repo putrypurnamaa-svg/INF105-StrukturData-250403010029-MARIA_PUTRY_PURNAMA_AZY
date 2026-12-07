@@ -44,3 +44,83 @@ Berikut penjelasan teknisnya:
 **Kesimpulan:**
 
 Berdasarkan keempat karakteristik tersebut, pohon yang dibangun tidak termasuk Full, Complete, Perfect, maupun Skewed Binary Tree. Hal ini disebabkan oleh struktur pohon yang memiliki susunan anak tidak penuh, khususnya pada node C yang hanya mempunyai satu anak di sebelah kanan.
+
+
+## Tugas 2: Implementasi DFS Traversal
+
+### Hasil Output Program
+
+![Hasil Tugas 2](screenshot_tugas2.png)
+
+
+### Pertanyaan Analisis 2: Penggunaan Post-Order Traversal
+
+**Pertanyaan:**
+
+Mengapa algoritma penghitungan ukuran total folder atau penghapusan direktori di sistem operasi wajib menggunakan pola Post-Order Traversal (LRN) dan bukan Pre-Order?
+
+**Jawaban:**
+
+Algoritma penghitungan ukuran total folder atau penghapusan direktori lebih tepat menggunakan pola Post-Order Traversal (LRN) karena proses ini harus mengunjungi dan menyelesaikan seluruh simpul anak terlebih dahulu sebelum memproses simpul induknya.
+
+Berikut alasan teknisnya:
+
+1. **Penghitungan Ukuran Folder**
+
+   Sistem harus menghitung ukuran seluruh file dan subfolder terlebih dahulu. Setelah itu, ukuran setiap subfolder dijumlahkan untuk mendapatkan total ukuran folder induk.
+
+2. **Penghapusan Direktori**
+
+   File dan subfolder harus dihapus terlebih dahulu sebelum folder induknya. Jika folder induk dihapus lebih dahulu, folder tersebut masih memiliki isi sehingga proses penghapusan dapat mengalami kendala.
+
+3. **Urutan Proses Lebih Tepat**
+
+   Post-Order menggunakan urutan Left → Right → Node (LRN), yaitu simpul anak kiri dan kanan diproses terlebih dahulu, kemudian simpul induk. Sedangkan Pre-Order menggunakan urutan Node → Left → Right (NLR), sehingga simpul induk diproses lebih dahulu.
+
+**Kesimpulan:**
+
+Post-Order Traversal lebih tepat digunakan untuk penghitungan ukuran folder dan penghapusan direktori karena memastikan seluruh simpul anak selesai diproses sebelum simpul induknya. Dengan demikian, proses dapat berjalan lebih teratur dan hasil perhitungan menjadi akurat.
+
+
+
+
+## Tugas 3: Implementasi BFS dan Rekonstruksi Pohon
+
+### A. Hasil Output Program
+
+![Hasil Tugas 3](screenshot_tugas3.png)
+
+### B. Pertanyaan Analisis 3
+
+**Pertanyaan:**
+
+Dapatkah sebuah Binary Tree direkonstruksi secara unik jika kita hanya memiliki urutan Pre-Order dan Post-Order tanpa In-Order? Berikan contoh dua pohon berbeda yang memiliki urutan Pre-Order dan Post-Order yang sama!
+
+**Jawaban:**
+
+Tidak selalu. Binary Tree tidak dapat direkonstruksi secara unik jika hanya menggunakan urutan Pre-Order dan Post-Order. Hal ini karena kedua traversal tersebut belum tentu memberikan informasi yang cukup untuk menentukan posisi anak kiri dan anak kanan.
+
+**Contoh pohon pertama:**
+
+```text
+    A
+   /
+  B
+```
+
+**Contoh pohon kedua:**
+
+```text
+  A
+   \
+    B
+```
+
+Kedua pohon memiliki struktur berbeda, tetapi menghasilkan urutan traversal yang sama:
+
+- Pre-Order: [A, B]
+- Post-Order: [B, A]
+
+**Kesimpulan:**
+
+Pre-Order dan Post-Order saja tidak cukup untuk merekonstruksi semua jenis Binary Tree secara unik. Informasi In-Order diperlukan untuk membantu menentukan posisi simpul kiri dan kanan.
