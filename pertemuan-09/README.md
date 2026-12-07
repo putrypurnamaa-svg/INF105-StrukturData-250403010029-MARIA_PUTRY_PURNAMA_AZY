@@ -3,6 +3,16 @@
 # Praktikum 09
 ## Binary Tree, DFS, dan BFS
 
+Identitas Mahasiswa
+
+Nama: Maria Putry Purnama Azy
+
+NIM: 250403010029
+
+Kelas: A
+
+Program Studi: Teknik Informatika
+
 ## Tugas 1: Properti Binary Tree
 
 ### Hasil Output Program
@@ -124,3 +134,17 @@ Kedua pohon memiliki struktur berbeda, tetapi menghasilkan urutan traversal yang
 **Kesimpulan:**
 
 Pre-Order dan Post-Order saja tidak cukup untuk merekonstruksi semua jenis Binary Tree secara unik. Informasi In-Order diperlukan untuk membantu menentukan posisi simpul kiri dan kanan.
+
+
+## Tugas 4: Pengujian Otomatis (Unittest)
+
+### Hasil Pengujian
+
+![Hasil Unittest](screenshot_unittest.png)
+
+### Kesimpulan
+
+Berdasarkan pengujian menggunakan modul unittest,
+seluruh 4 pengujian berhasil dijalankan dengan hasil OK.
+Pengujian meliputi properti struktur Binary Tree,
+DFS Traversal, BFS Traversal, dan rekonstruksi pohon.
