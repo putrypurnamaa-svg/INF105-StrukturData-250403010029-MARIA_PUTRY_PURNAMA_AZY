@@ -49,7 +49,6 @@ Hasil tersebut membuktikan bahwa BST dapat menyimpan data sesuai aturan dan mena
 
 ![Screenshot Tugas 1](screenshot_tugas1.png)
 
-![Screenshot Hasil Tugas 1](screenshot_tugas1_2.png)
 
 ---
 
@@ -145,6 +144,13 @@ Hasil Inorder:
 
 Ketiga kasus penghapusan berhasil dilakukan tanpa merusak aturan Binary Search Tree.
 
+**Screenshot Hasil Tugas 2:**
+
+![Screenshot Tugas 2](screenshot_tugas2.png)
+
+---
+
+## 4. Tugas 3 – Analisis Tinggi Pohon dan Balance Factor
 ---
 
 ## 4. Tugas 3 – Analisis Tinggi Pohon dan Balance Factor
