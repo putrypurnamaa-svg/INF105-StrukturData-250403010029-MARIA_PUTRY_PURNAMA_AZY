@@ -15,6 +15,8 @@ Pada praktikum pertemuan 11 ini, dilakukan pembelajaran mengenai struktur data G
 
 Dalam praktikum ini, graph diimplementasikan menggunakan dua metode, yaitu Adjacency Matrix dan Adjacency List. Selain itu, diterapkan algoritma Breadth First Search (BFS), Depth First Search (DFS), pendeteksian siklus (*Cycle Detection*), dan pencarian jalur terpendek (*Shortest Path*). Pada akhir praktikum, dilakukan pengujian program menggunakan Unit Testing untuk memastikan fungsi-fungsi berjalan dengan baik.
 
+Untuk mendukung proses penelusuran graf menggunakan BFS, dibuat implementasi LinkedQueue berbasis Linked List. LinkedQueue memiliki kompleksitas waktu O(1) untuk operasi *enqueue* (menambahkan data) dan *dequeue* (mengambil data). Hal ini membuat proses BFS lebih efisien karena penambahan dan pengambilan simpul tidak perlu menelusuri seluruh antrean.
+
 ---
 
 ## TUGAS 1 – GRAPH MATRIX
@@ -109,9 +111,9 @@ Algoritma BFS dapat menemukan jalur terpendek pada graf tidak berbobot karena me
 
 Dengan cara tersebut, ketika BFS menemukan simpul tujuan, jalur yang ditemukan memiliki jumlah sisi paling sedikit.
 
-Sedangkan DFS melakukan penelusuran dengan mengikuti satu jalur sedalam mungkin sebelum kembali ke simpul sebelumnya. Karena DFS tidak memprioritaskan jumlah sisi atau jarak, jalur yang ditemukan belum tentu merupakan jalur terpendek.
+Sementara itu, DFS melakukan penelusuran dengan mengikuti satu jalur sedalam mungkin sebelum kembali ke simpul sebelumnya. Karena DFS tidak memprioritaskan jumlah sisi atau jarak, jalur yang ditemukan belum tentu merupakan jalur terpendek.
 
----
+Jumlah *hop* dihitung berdasarkan banyaknya sisi yang dilewati, bukan jumlah simpul yang terdapat dalam jalur. Oleh karena itu, jalur Malang–Blitar–Kediri memiliki tiga simpul, tetapi hanya dua *hop*.
 
 ## TUGAS 4 – UNIT TESTING
 
@@ -160,6 +162,8 @@ Hasil pengujian menunjukkan bahwa seluruh 19 test case berhasil dijalankan. Deng
 
 ## GITHUB REPOSITORY
 
-**Repository:** `INF105-StrukturData-250403010029-MARIA_PUTRY_PURNAMA_AZY`
+Repository:
+[INF105-StrukturData-250403010029-MARIA_PUTRY_PURNAMA_AZY](https://github.com/putrypurnamaa-svg/INF105-StrukturData-250403010029-MARIA_PUTRY_PURNAMA_AZY)
 
-**Folder Praktikum:** `pertemuan-11`
+Folder Praktikum 11:
+[pertemuan-11](https://github.com/putrypurnamaa-svg/INF105-StrukturData-250403010029-MARIA_PUTRY_PURNAMA_AZY/tree/main/pertemuan-11)
