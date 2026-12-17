@@ -73,11 +73,11 @@ DFS melakukan penelusuran dengan mengikuti satu jalur sedalam mungkin sebelum ke
 
 ### 3. Analisis
 
-Adjacency List menyimpan hubungan setiap simpul dalam bentuk daftar. Metode ini dapat menghemat penggunaan memori, terutama pada graf yang memiliki jumlah hubungan atau sisi relatif sedikit.
+Pada algoritma BFS, perintah `visited.add(neighbor)` harus dilakukan ketika simpul dimasukkan ke dalam queue (enqueue) agar simpul tersebut langsung ditandai sebagai sudah ditemukan.
 
-Algoritma BFS menggunakan struktur data Queue untuk mengunjungi simpul berdasarkan tingkat kedekatannya. Simpul yang sudah dikunjungi ditandai menggunakan `visited set` ketika dimasukkan ke antrean agar tidak terjadi penambahan simpul yang sama secara berulang.
+Jika penandaan dilakukan saat simpul dikeluarkan (dequeue), simpul yang sama masih dapat dimasukkan ke dalam queue berkali-kali melalui hubungan dari simpul lainnya. Hal ini menyebabkan antrean berisi data duplikat dan membuat proses penelusuran menjadi tidak efisien.
 
-Sedangkan DFS menggunakan rekursi untuk menelusuri graf secara mendalam. Perbedaan kedua algoritma terlihat dari urutan kunjungan simpul yang dihasilkan, meskipun keduanya dapat digunakan untuk menelusuri simpul-simpul yang terhubung.
+Oleh karena itu, penandaan saat enqueue membantu mencegah kunjungan berulang, menghemat penggunaan memori, dan memastikan proses BFS berjalan dengan benar.
 
 ---
 
@@ -105,9 +105,11 @@ Dengan jumlah hop sebanyak `2`. Artinya, terdapat dua sisi yang harus dilewati, 
 
 ### 3. Analisis
 
-Pendeteksian siklus dilakukan menggunakan DFS dengan mencatat simpul sebelumnya atau *parent*. Dengan cara ini, program dapat membedakan hubungan kembali ke parent dengan hubungan yang menunjukkan adanya siklus.
+Algoritma BFS dapat menemukan jalur terpendek pada graf tidak berbobot karena melakukan penelusuran berdasarkan tingkat jarak dari simpul awal. BFS akan mengunjungi semua simpul yang memiliki jarak satu sisi terlebih dahulu, kemudian dilanjutkan ke simpul dengan jarak dua sisi, dan seterusnya.
 
-Pencarian jalur terpendek menggunakan BFS karena algoritma ini menelusuri simpul berdasarkan tingkat jarak. Pada graf tidak berbobot, BFS dapat menemukan jalur dengan jumlah sisi paling sedikit. Oleh karena itu, hasil pencarian dari Malang menuju Kediri menunjukkan jalur terpendek dengan dua hop.
+Dengan cara tersebut, ketika BFS menemukan simpul tujuan, jalur yang ditemukan memiliki jumlah sisi paling sedikit.
+
+Sedangkan DFS melakukan penelusuran dengan mengikuti satu jalur sedalam mungkin sebelum kembali ke simpul sebelumnya. Karena DFS tidak memprioritaskan jumlah sisi atau jarak, jalur yang ditemukan belum tentu merupakan jalur terpendek.
 
 ---
 
